@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text and BG</title>
+    <style>
+        body{
+            background-color: #f2f2f2;
+            /* background-image: url("travel/logo.jpg"); */
+            background-size: 300px 300px;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        p{
+            color: #333;
+            text-align:center;
+            text-indent: 40px;
+            line-height: 30px;
+            word-spacing: 5px;
+        }
+
+        h1{
+            color: navy;
+            text-align: center;
+            text-decoration: underline;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 2px grey;
+        }
+    </style>
+</head>
+<body>
+    <h1>Text and Background</h1>
+    <p>CSS provides many text properties to control the appearance of text such as color, alignment, spacing, transformations, and shadows.
+    
+    Background properties allow you to add colors and images to enhance the overall look of a webpage.
+    </p>
+
+    <hr>
+
+    <p style="display: block; background-color: lightblue;">This is a block element</p>
+
+    <span style="display: inline; background-color: bisque;">Inline element</span>
+
+    <span style="display: inline; background-color: cadetblue;">Another inline element</span>
+
+    <div style="display: inline; background-color: coral;">Block level element</div>
+
+    <hr>
+    <div style="display:flex; background-color: cadetblue; gap: 10px;">
+        <div style="background-color: aqua; width: 50px; height: 50px">Block1</div>
+
+        <div style="background-color: red; width: 50px; height: 50px">Block2</div>
+
+        <div style="background-color: blue; width: 50px; height: 50px">Block3</div>
+    </div>
+
+     <hr>
+    <div style="display:grid; grid-template-rows:100px 100px; gap: 10px;">
+        <div style="background-color: aqua; width: 50px; height: 50px">Block1</div>
+
+        <div style="background-color: red; width: 50px; height: 50px">Block2</div>
+
+        <div style="background-color: blue; width: 50px; height: 50px">Block3</div>
+
+        <div style="background-color: aqua; width: 50px; height: 50px">Block1</div>
+
+        <div style="background-color: red; width: 50px; height: 50px">Block2</div>
+
+        <div style="background-color: blue; width: 50px; height: 50px">Block3</div>
+    </div>
+</body>
+</html>

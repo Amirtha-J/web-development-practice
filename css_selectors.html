@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* [name]{
+           border: 3px solid red; 
+        } */
+
+        /* [name="description"]{
+            border: 3px solid red;
+        } */
+
+        /* [name~="para"]{
+            border: 3px solid blue;
+        } */
+
+        /*a[href^="https:"]{
+            color: red;
+        }*/
+
+        img[src$="jpg"]{
+            height: 200px;
+            width: 200px;
+            border: 3px solid grey;
+        } 
+
+        p[class*="note"]{
+            border: 3px solid blue;
+        }
+
+        /* div > p{
+            color:brown;
+        } */
+
+        button:hover{
+            background-color: bisque;
+        }
+
+        button:active{
+            background-color: red;
+        }
+
+        input:focus{
+            color: red;
+        }
+        
+        a:active{
+            color: black;
+        }
+
+        a:link{
+            color:yellowgreen;
+        }
+
+        a:visited{
+            color: red;
+        }
+
+        a:hover{
+            color: blue;
+        }
+
+        /* ul li:first-child{
+            color:aqua;
+        }
+
+        ul li:last-child{
+            color:blueviolet;
+        } */
+
+        ul li:nth-child(2n){
+            color:red;
+        }
+
+        div p:nth-of-type(3){
+            background-color: antiquewhite;
+        }
+
+        div p:first-of-type{
+            background-color: aqua;
+        }
+
+        div p:last-of-type{
+            background-color: azure;
+        }
+
+        h5::first-letter{
+            color: chocolate;
+            font-size: 50px;
+        }
+
+        pre::first-line{
+            color: blue;
+        }
+        h6{
+            font-size: large;
+        }
+
+        h6::before{
+            content:"Note:";
+            color: green;
+        }
+
+        h6::after{
+            content: "\2713";
+            color: red;
+        }
+
+        div section:last-of-type p{
+            color: red;
+            background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Attribute selector</h1>
+    Name: <input type="text" name="username">
+
+    <p name="description">second rule</p>
+
+    <p name="para tag">third rule</p>
+
+    <a href="https://google.com" target="_blank">Google (fourth rule)</a>
+
+    <br><br>
+    <a href="http://youtube.com">Youtube</a>
+
+    <hr>
+
+    <img src="travel/logo.jpg" alt="Logo">
+    <img src="travel/banner.jpg" alt="Banner">
+    <hr>
+
+    <p class="note">Contains a value - substring rule</p>
+
+    <hr>
+
+    <div>
+        <section>
+            <p>P inside section</p>
+        </section>
+        <p>P outside section but inside div - styling using child selector</p>
+    </div>
+
+    <hr>
+
+    <button>Submit</button>    
+
+    <hr>
+
+    <h3>Focus example</h3>
+    Name: <input type="text" placeholder="Enter your name">
+    <hr>
+
+    <a href="https://leetcode.com">Leetcode</a>
+
+    <hr>
+
+    <ul>
+        <li>TSA</li>
+        <li>WC</li>
+        <li>SDN</li>
+        <li>IP</li>
+        <li>LA</li>
+        <li>CCS</li>
+        <li>IOT</li>
+    </ul>
+
+    <hr>
+
+    <div>
+        <p>CSE</p>
+        <h4>IT</h4>
+        <p>EEE</p>
+        <p>ECE</p>
+        <h4>MECH</h4>
+        <p>CIVIL</p>
+    </div>
+
+    <hr>
+
+    <h5>First letter</h5>
+
+    <pre>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+         Inventore voluptate, ipsam ea optio soluta, cum totam illum 
+         consectetur quos assumenda officiis blanditiis nemo consequatur, 
+         adipisci nesciunt. Ipsum dignissimos quo cumque.</pre>
+
+    <hr>
+
+    <h6>This is CSS Selectors</h6>
+    
+    <hr>
+
+    <div>
+        <section>
+            <p>Paragraph1 of section1</p>
+        </section>
+
+        <section>
+            <p>Paragraph1 of section2</p>
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic light</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .body{
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .signal{
+            width: 120px;
+            background: black;
+            opacity:0.8;
+            align-items: center;
+            border-radius: 20px;
+            box-shadow: 0 0 15px;
+        }
+        .light{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 15px auto;
+            opacity: 0.3;
+        }
+        .red{
+            background: red;
+            animation: redLight 3s infinite;
+        }
+        @keyframes redLight {
+            0%, 30%{
+                opacity: 1;
+                box-shadow: 0 0 30px red;
+            }
+            31%, 100%{
+                opacity: 0.3;
+                box-shadow: none;
+            }
+        }
+        .yellow{
+            background: yellow;
+            animation: yellowLight 3s infinite;
+        }
+        @keyframes yellowLight {
+            0%, 30%{
+                opacity: 0.3;
+                box-shadow: none;
+            }
+            31%, 50%{
+                opacity: 1;
+                box-shadow: 0 0 30px yellow;
+            }
+        }
+        @keyframes greenLight {
+            0%, 50%{
+                opacity: 0.3;
+                box-shadow: none;
+            }
+            51%, 100%{
+                opacity: 1;
+                box-shadow: 0 0 30px green;
+            }
+        }
+        .green{
+            background: green;
+            animation: greenLight 3s infinite;
+        }
+        .spinner{
+            height: 100px;
+            width: 100px;
+            border: 12px solid lightgray;
+            border-top: 12px solid rgb(80, 80, 206);
+            border-radius: 50%;
+            animation: spin 3s infinite;
+        }
+        @keyframes spin {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="signal">
+        <div class="light red"></div>
+        <div class="light yellow"></div>
+        <div class="light green"></div>
+    </div>
+    <div class="spinner"></div>
+
+</body>
+</html>

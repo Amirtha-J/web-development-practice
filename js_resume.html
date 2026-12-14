@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>JavaScript Resume</title>
+    <style>
+        body{
+            background: #f5f7fa;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.7;
+        }
+        .container{
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            color: #ff9800;
+            text-align: center;
+        }
+
+        h2{
+            color: #0b47a1;
+            font-family: Arial, Helvetica, sans-serif;
+            border-left: 5px solid #ff9800;
+            padding-left:  10px;
+        }
+
+        .timeline{
+            border-left: 4px solid #2196f3;
+            margin-left: 20px;
+            padding-left: 25px;
+        }
+        .event{
+            margin-bottom: 25px;
+            position: relative;
+        }
+        .event::before{
+            content: "";
+            width: 18px;
+            height: 18px;
+            background-color: #2196f3;
+            position: absolute;
+            border-radius: 50%;
+            left: -36px;
+            top: 5px;
+        }
+
+        table{
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        table, th, td{
+            border: 2px solid #ccc;
+            padding: 10px;
+        }
+        th{
+            background-color: #2196f3;
+            color: white;
+        }
+
+        .facts{
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 5px solid #ff9800;
+        }
+        ol{
+            background-color: #e8f5e9;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <script src="jjavascipt.js">
+        console.log("Hi");
+    </script>
+    
+    
+    <div class="container">
+        <h1>History of JavaScript</h1>
+        <h2>Introduction</h2>
+        <p>JavaScript is one of the world's most popular programming languages. It is mainly used to make websites interactive and dynamic. Today it is also used for mobile applications, backend development, desktop applications and even artificial intelligence.</p>
+        <hr>
+
+        <h2>Why was JavaScript created?</h2>
+        <p>In the early 1990's, websites were static. Users could only read information. There were no animations, validations, or interactive buttons. A language was needed to make wb pages interactive.</p>
+        <hr>
+
+        <h2>JavaScript Timeline</h2>
+
+        <div class="timeline">
+            <div class="event">
+                <h3>1993 - Netscape Navigator</h3>
+                <p>Netscape Navigator became one of the most popular web browsers. Netscape wanted a scripting language for web pages.</p>
+            </div>
+
+            <div class="event">
+                <h3>JavaScript was Created</h3>
+                <p>Brendon Eich created JavaScript in <strong>10 days</strong> while working in Netscape.</p>
+                <p>Original Names:</p>
+                <ul>
+                    <li>Mocha</li>
+                    <li>LiveScript</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="event">
+                <h3>1996 - Microsoft JScript</h3>
+                <p>Microsoft introduced Jscript for Internet Explorer. This caused browser compatibility problems.</p>
+            </div>
+
+            <div class="event">
+                <h3>1997 - ECMA Script (European Computer Manufacturers Association</h3>
+                <p>ECMA international standardized JavaScript. The official standard became known as <strong>ECMAScript</strong>.</p>
+            </div>
+
+            <div class="event">
+                <h3>2009 - ES5</h3>
+                <p>Introduced JSON support, Strict Mode and many useful Array methods</p>
+            </div>
+
+            <div class="event">
+                <h3>2015 - ES6 (ES2015)</h3>
+                <p>One of the biggest updates to JavaScript</p>
+                <ul>
+                    <li>let</li>
+                    <li>const</li>
+                    <li>Array Functions</li>
+                    <li>Classes</li>
+                    <li>Promises</li>
+                    <li>Template Literals</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <h2>Java vs JavaScript</h2>
+        <table>
+            <tr>
+                <th>Java</th>
+                <th>JavaScript</th>
+            </tr>
+
+            <tr>
+                <td>Compiled Language</td>
+                <td>Interpreted/JIT Language</td>
+            </tr>
+
+            <tr>
+                <td>Runs on JVM</td>
+                <td>Runs inside Browser & Node.js</td>
+            </tr>
+
+            <tr>
+                <td>Object Oriented</td>
+                <td>Prototype-Based</td>
+            </tr>
+
+            <tr>
+                <td>Created by James Gosling</td>
+                <td>Created by Brendon Eich</td>
+            </tr>
+
+            <tr>
+                <td>Used for Enterprise Applications</td>
+                <td>Used for Web Development</td>
+            </tr>
+        </table>
+        <hr>
+
+        <h2>Where is JavaScript Used?</h2>
+        <ul>
+            <li>Interactive Websites</li>
+            <li>Frontend Development</li>
+            <li>Backend Development (Node.js)</li>
+            <li>Mobile Apps (React Native)</li>
+            <li>Desktop Apps (Electron)</li>
+            <li>Games</li>
+            <li>Artificial Intelligence</li>
+            <li>IoT Apllications</li>
+        </ul>
+        <hr>
+
+        <h2>Popular JavaScript Frameworks</h2>
+        <ul>
+            <li>React</li>
+            <li>Angular</li>
+            <li>Vue.js</li>
+            <li>Next.js</li>
+            <li>Express.js</li>
+            <li>Node.js Runtime</li>
+        </ul>
+        <hr>
+
+        <h2>Browser JavaScript Engines</h2>
+        <table>
+            <tr>
+                <th>Browser</th>
+                <th>Engine</th>
+            </tr>
+            <tr>
+                <td>Chrome</td>
+                <td>V8</td>
+            </tr>
+
+            <tr>
+                <td>Microsoft Edge</td>
+                <td>V8</td>
+            </tr>
+
+            <tr>
+                <td>Mozilla Firefox</td>
+                <td>SpiderMonkey</td>
+            </tr>
+
+            <tr>
+                <td>Safari</td>
+                <td>JavaScript Core</td>
+            </tr>
+        </table>
+        <hr>
+
+        <div class="facts">
+            <h3>Interesting Facts</h3>
+            <ul>
+                <li>Created in just 10 days</li>
+                <li>Created by Brendon Eich</li>
+            </ul>
+        </div>
+        <hr>
+
+        <h2>Questions</h2>
+        <ol>
+            <li>Who created JavaScript?</li>
+            <li>In which year was JavaScipt created?</li>
+            <li>What was the first name of JavaScript?</li>
+            <li>What is ECMAScript?</li>
+            <li>Why was JavaScript renamed from LiveScript?</li>
+        </ol>
+    </div>
+</body>
+</html>

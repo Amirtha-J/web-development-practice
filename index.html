@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width initial-scale=1.0" />
+    <link rel="icon" href="assets/studying.png" type="image/jpg" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <h1>This is a header</h1>
+    </header>
+    <h1>Heading1</h1>
+    <h2>Heading2</h2>
+    <h3>Heading3</h3>
+    <h4>Heading4</h4>
+    <h5>Heading5</h5>
+    <h6>Heading6</h6>
+    <p>
+      This is a paragraph. Lorem ipsum dolor sit, amet consectetur adipisicing
+      elit. Ea in nulla et laudantium qui amet nisi minus optio, cum dolorem
+      ullam dolor laborum reiciendis nesciunt earum quisquam voluptatibus at
+      suscipit?
+    </p>
+
+    <hr />
+
+    <pre>
+This is <i>pre</i> tag. Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+    Similique ea eum eius velit doloribus repellat blanditiis molestiae et voluptas
+    magni officiis impedit explicabo, deleniti perspiciatis optio. Non, aliquam. 
+    Eligendi, odio?</pre
+    >
+
+    <p>This is <strong>Strong</strong> tag</p>
+    <p>This is <em>em</em> tag</p>
+    <p>This is <mark>Mark</mark> tag</p>
+
+    <p>(a + b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup> + 2ab</p>
+
+    <p>C + O<sub>2</sub> --> CO<sub>2</sub></p>
+
+    <p><del>This is del tag</del></p>
+
+    <ol type="a" start="5">
+      <li>One</li>
+      <li>Two</li>
+      <li>Three</li>
+      <li>Four</li>
+    </ol>
+
+    <ul type="">
+      <li>One</li>
+      <li>Two</li>
+      <li>Three</li>
+      <li>Four</li>
+    </ul>
+
+    <hr />
+    <dt>Description</dt>
+    <dd>Description content</dd>
+    <hr />
+
+    <h4>Skills</h4>
+    <ol>
+      <b><li>Technical Skills</li></b>
+      <ul type="circle">
+        <li>Java</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>SQL</li>
+      </ul>
+      <b><li>Soft Skills</li></b>
+      <ul type="square">
+        <li>Communication</li>
+        <li>Time management</li>
+        <li>Team work</li>
+        <li>Public speaking</li>
+      </ul>
+      <b><li>Hobbies</li></b>
+      <ul type="disk">
+        <li>Cooking</li>
+        <li>Drawing</li>
+        <li>Gardening</li>
+      </ul>
+    </ol>
+
+    <hr />
+
+    <table border="1" cellpadding="10" cellspacing="0">
+      <tr>
+        <th>Name</th>
+        <th>Dept</th>
+        <th>Marks</th>
+      </tr>
+
+      <tr>
+        <td>Amirtha</td>
+        <td>CSE</td>
+        <td>90</td>
+      </tr>
+
+      <tr>
+        <td>Veena</td>
+        <td rowspan="2">IT</td>
+        <td>90</td>
+      </tr>
+
+      <tr>
+        <td>SJ</td>
+        <td>95</td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">Total Marks</td>
+        <td>275</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <a href="https://www.google.com">Google</a><br /><br />
+
+    <a href="https://www.google.com" target="_blank">Google in new tab</a>
+    <hr />
+
+    <img
+      src="https://th.bing.com/th/id/OIP.FSRmO_JhIlGL7XO1wFGisQHaCT?w=336&h=109&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+      alt="Google logo"
+    />
+
+    <hr />
+    <img
+      src="assets/studying.png"
+      alt="Studying icon"
+      height="250px"
+      width="200px"
+    />
+    <hr />
+
+    <p>Audio tag</p>
+    <audio src=""></audio>
+
+    <hr />
+
+    <p>Video tag - local</p>
+    <video
+      controls
+      src="C://Users//jmami//Documents//New_folder//Bosch_S01E01.mkv"
+    ></video>
+
+    <hr />
+
+    <p>Video tag - online using Iframe</p>
+
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/nlM_wCuWgu4?si=7IGDcmn6PFtXTqFi"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+    <hr />
+    <h3>Form</h3>
+
+    <form action="post" submit="submit.php">
+        <fieldset>
+            <legend>Student Registration Form</legend>
+      Name:
+      <input
+        type="text"
+        name="name"
+        placeholder="Enter your name"
+        required
+      /><br /><br />
+      Email:
+      <input
+        type="email"
+        name="email"
+        placeholder="Enter your email" required
+      /><br /><br />
+      Password:
+      <input
+        type="password"
+        name="password"
+        placeholder="Enter your password" required
+      /><br /><br />
+      Roll No:
+      <input
+        type="number"
+        name="rollno"
+        placeholder="Enter your roll no" required
+      /><br /><br />
+      DOB: <input type="date" name="dob" required/><br /><br />
+      Gender: <input type="radio" name="gender" value="male" /> Male
+      <input type="radio" name="gender" value="female" /> Female
+      <input type="radio" name="gender" value="other"> Other
+      <br><br>
+
+      Courses: <input type="checkbox" name="courses" value="html"> HTML
+      <input type="checkbox" name="courses" value="java"> Java
+      <input type="checkbox" name="courses" value="python"> Python
+      <input type="checkbox" name="courses" value="cpp"> C++
+
+      <br><br>
+
+      Country: <select name="country">
+            <option value="" selected disabled>select country</option>
+            <option value="india" >India</option>
+            <option value="argentina">Argentina</option>
+            <option value="brazil">Brazil</option>
+            <option value="japan">Japan</option>
+            <option value="england">England</option>
+      </select>
+      <br><br>
+
+      Feedback: <textarea name="feedback" placeholder="Enter your feedback" rows="5" cols="20" required></textarea><br><br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Clear</button>
+      </fieldset>
+    </form><br>
+
+    <hr>
+
+    <h3>Semantic tags</h3>
+
+    <abbr title="HyperText Markup Language">HTML</abbr>
+
+    <p><var>x</var> = 10</p>
+
+
+    <blockquote><q>Time is Gold</q></blockquote>
+
+    <address>
+      RM Colony <br>
+      Dindigul <br>
+      Tamilnadu
+    </address>
+
+    <p>Class starts at <time>9:00 AM</time>(with time tag)</p>
+
+    <p>Class starts at 9:00 AM (without time tag)</p>
+
+    <details>
+      <summary>What is HTML?</summary>HTML stands for HyperText Markup Language
+    </details>
+    <br>
+
+    JAVA: <progress value="80" max="100"></progress><br><br>
+
+    Skill level: <meter min="0" max="10" value="8"></meter>
+
+    <p title="You are here">This is example for title tag</p>
+
+    <p draggable="true">Drag</p>
+
+  </body>
+</html>

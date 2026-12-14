@@ -1,0 +1,17 @@
+h2{
+    color: red;
+}
+
+ #para, #uls{
+    color: blue;
+    background-color: beige;
+} 
+
+.uls, .para{
+    background-color: rgb(242, 232, 218);
+    color: blueviolet;
+}
+
+div p{
+    color: green;
+}
